@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "title": "The Inside Label",
+  "format": "series",
+  "episodeCount": 30,
+  "ratio": "9:16",
+  "style": "Grounded live action in two small Lagos tailoring shops. Warm brown skin, worn wood and matte cotton against a single flash of gold silk. Use soft daylight and let a look finish before the cut. Keep eyes, fingers and the clue in the middle two thirds of the vertical frame. Leave the bottom fifth clear for captions.",
+  "language": "English",
+  "premise": "A young tailor finds her aunt's name inside her mother's prize dress just before an anniversary portrait. Tomorrow she is due to teach a class advertised under her mother's name.",
+  "audience": "Viewers of short family dramas about work, ambition and the debts between generations.",
+  "refs": [
+    {
+      "id": "dami",
+      "kind": "cast",
+      "name": "Dami",
+      "image": "ref-dami.png",
+      "details": "A 27-year-old Nigerian tailor, 168 cm, compact build, deep brown skin with faint acne marks on the temples, dark almond eyes and short twists pinned low. Cream cotton camp shirt with rolled sleeves, high-waisted rust pencil skirt to just below the knees, tan flats. Bare hands and wrists. Right-handed. Her eyes go still when a detail bothers her.",
+      "voice": "Conversational Lagos English, clear middle register. Speaks quickly at work and spaces out the words when challenging her mother. No recording or voice permission supplied."
+    },
+    {
+      "id": "kemi",
+      "kind": "cast",
+      "name": "Kemi",
+      "image": "ref-kemi.png",
+      "details": "Dami's mother, a 54-year-old Nigerian dressmaker, 161 cm, broad shoulders, warm dark brown skin, fine smile lines and a short natural crop silver at the temples. Indigo linen tunic, loose navy trousers, brown sandals and small brass stud earrings. Bare hands. She keeps her chin level when caught off guard.",
+      "voice": "Low, dry Lagos English with an easy authority. Give the admission one full breath of silence. No recording or voice permission supplied."
+    },
+    {
+      "id": "shop",
+      "kind": "place",
+      "name": "Kemi's alterations shop",
+      "image": "ref-shop.png",
+      "details": "A narrow 4 by 5 metre room. A 90 by 160 cm cutting table, 90 cm high, runs north to south at centre. Dami stands west facing east, Kemi east facing west. Film dialogue from the south aisle so Dami is screen left and Kemi right. A glazed door at the northeast corner opens onto the lane. Soft late afternoon light enters through a west window, white wall bounce on the east. A black sewing machine sits against the north wall. Keep both long sides of the table clear."
+    },
+    {
+      "id": "dress",
+      "kind": "prop",
+      "name": "Gold prize dress",
+      "image": "ref-dress.png",
+      "details": "A fitted knee-length dress in ochre gold silk with a quiet sheen, turned inside out on the table. Neckline draped over the east edge, skirt hem west, flat side pleat held closed by long storage stitches. A 6 cm facing folds in at the hem. Its free edge has come unstitched for 10 cm. The west fold stays attached like a hinge. Show the facing flat and lifted towards the west. No loose tools."
+    },
+    {
+      "id": "label",
+      "kind": "prop",
+      "name": "Bisi's maker strip",
+      "image": "ref-label.png",
+      "details": "A single 7 by 2 cm ivory cotton strip sewn flat at both ends to the skirt's inner surface, under the loose facing. Blue block embroidery reads CUT BY BISI on one face. Blank reverse against the silk. Top edge east, first letter north, upright for Dami looking east. The strip stays attached when the facing lifts. For exact lettering use a clean fabric plate and add the blue stitches in the edit."
+    }
+  ],
+  "outline": [
+    {
+      "number": 1,
+      "title": "The Inside Label",
+      "hook": "At her mother's shop in Lagos, Dami finds a loose hem on the gold dress due for a portrait.",
+      "turn": "She lifts the facing to mend it. A strip of cotton says CUT BY BISI.",
+      "exit": "Her mother Kemi tells her to close it.",
+      "carry": "Keep the strip exposed. Dami has heard only Kemi's name in the story of the prize dress."
+    },
+    {
+      "number": 2,
+      "title": "One Name",
+      "hook": "Dami asks if Auntie Bisi really cut the winning dress.",
+      "turn": "Kemi admits her sister cut every piece. Dami blames the paper for the omission.",
+      "exit": "Kemi takes the blame herself. Two knocks sound at the door.",
+      "carry": "At the cutting table, Dami knows who left Bisi out. The visitor has heard nothing."
+    },
+    {
+      "number": 3,
+      "title": "The Same Picture",
+      "hook": "Tayo, the photographer, holds up the old newspaper clipping at the shop door.",
+      "turn": "He wants the very same picture for the twenty-fifth anniversary. Kemi reaches for the dress.",
+      "exit": "Dami asks whether his frame can fit two people.",
+      "carry": "Tayo sees only Kemi in the clipping. Dami still has the dress on the table."
+    },
+    {
+      "number": 4,
+      "title": "The Other Chair",
+      "hook": "Tayo slides a second chair beside Kemi's.",
+      "turn": "Dami gives him the other name. Kemi says Bisi agreed to stay out of the photograph.",
+      "exit": "Dami looks through the window at her aunt's open shop across the lane.",
+      "carry": "Tayo holds the shot. Dami wants Bisi's account before the portrait goes ahead."
+    },
+    {
+      "number": 5,
+      "title": "One Evening",
+      "hook": "Dami crosses the lane and finds Bisi chalking a skirt pattern.",
+      "turn": "Bisi admits she agreed to disappear for one evening. Her chalk snaps when Dami says Kemi still tells that story.",
+      "exit": "Bisi lays two unequal chalk pieces in her palm and asks Dami to pick.",
+      "carry": "The two pieces in Bisi's hand stand in for a draw the sisters made years ago."
+    },
+    {
+      "number": 6,
+      "title": "The Short Piece",
+      "hook": "Dami takes the short piece. Bisi says that would have sent her to college.",
+      "turn": "The prize was tuition for one. The sisters entered under the name of whoever drew short.",
+      "exit": "Dami asks what the other sister got.",
+      "carry": "Bisi pockets the longer chalk. Kemi won the place with their joint work."
+    },
+    {
+      "number": 7,
+      "title": "After School",
+      "hook": "Bisi says Kemi promised to teach her each lesson after class.",
+      "turn": "She opens a dog-eared exercise book. One careful diagram of a dart gives way to blank pages.",
+      "exit": "Dami turns the book over. A second set of lessons starts from the back.",
+      "carry": "Dami holds the open book in Bisi's shop. The second hand is unfamiliar."
+    },
+    {
+      "number": 8,
+      "title": "From the Back",
+      "hook": "The second handwriting is Bisi's. She learned by taking apart clothes people threw away.",
+      "turn": "Dami offers her the second chair in the portrait. Bisi points to a flyer in the window instead.",
+      "exit": "It advertises a class on cutting the prize dress with Kemi.",
+      "carry": "The flyer sits in Bisi's window. She wants to know who will actually teach."
+    },
+    {
+      "number": 9,
+      "title": "The Substitute",
+      "hook": "Dami admits she will teach. Her mother says a familiar name sells places.",
+      "turn": "Bisi silently puts the old clipping beside the new flyer. Dami sees the same name on both.",
+      "exit": "She unpins the flyer herself.",
+      "carry": "Dami has the flyer. Her first class starts tomorrow. Bisi wants to see her sample."
+    },
+    {
+      "number": 10,
+      "title": "The Sample",
+      "hook": "Dami turns sideways to show the rust skirt she cut for tomorrow's lesson.",
+      "turn": "She copied the silhouette from the clipping while the original was in storage. Bisi studies the narrow hem.",
+      "exit": "She nudges a low blue step towards Dami with her foot.",
+      "carry": "The sample is on Dami. The step is on the clear floor beside Bisi's table."
+    },
+    {
+      "number": 11,
+      "title": "Mind the Step",
+      "hook": "Dami tries to step up. The rust skirt pulls tight above her knees.",
+      "turn": "She hikes it up with both hands and manages the step. Bisi asks how she would do that carrying shopping.",
+      "exit": "Dami steps down and asks to see the original pattern.",
+      "carry": "The test has exposed a flaw. Dami needs a working pattern before morning."
+    },
+    {
+      "number": 12,
+      "title": "The Only Copy",
+      "hook": "Bisi says the paper pattern went into the bin years ago.",
+      "turn": "She offers to take a fresh pattern straight from the dress. Dami invites her across the lane.",
+      "exit": "Bisi tucks her exercise book under her arm, slides the bolt on the back door and walks out the front.",
+      "carry": "Bisi and Dami head to Kemi's. Dami carries the flyer. Tayo is still waiting."
+    },
+    {
+      "number": 13,
+      "title": "Two Sisters",
+      "hook": "Bisi crosses the threshold. Kemi gets up from the portrait chair.",
+      "turn": "Tayo raises his camera. Bisi asks him to put it down until she has seen the dress.",
+      "exit": "Kemi turns the open hem towards her sister.",
+      "carry": "The camera is down. Bisi can see the strip she stitched into the gold skirt."
+    },
+    {
+      "number": 14,
+      "title": "Still There",
+      "hook": "Bisi runs a fingertip along the blue letters. She thought Kemi had cut them out.",
+      "turn": "Kemi shows her the tiny repairs that kept the strip in place through years of wear.",
+      "exit": "Bisi asks why she could mend a name in private and leave it out in public.",
+      "carry": "Both sisters know Kemi preserved the label. Tayo and Dami wait for an answer."
+    },
+    {
+      "number": 15,
+      "title": "The Second Year",
+      "hook": "Kemi says she was afraid the college would take the prize back.",
+      "turn": "Bisi asks about the year after graduation. Kemi has no answer for that one.",
+      "exit": "Dami lays the new flyer over the dress. She asks about tomorrow.",
+      "carry": "Kemi sees her name above a lesson Dami prepared. The flyer is on the table."
+    },
+    {
+      "number": 16,
+      "title": "Three Names",
+      "hook": "Kemi crosses out her name on the flyer and writes Dami's.",
+      "turn": "Dami stops her mother from handing it back. She admits her sample failed the step test.",
+      "exit": "She asks Bisi to teach her the missing part right now.",
+      "carry": "Dami has asked for help in front of Kemi. The dress lies wrong side out."
+    },
+    {
+      "number": 17,
+      "title": "A Flat Fold",
+      "hook": "Bisi turns the skirt over and runs a finger up the other side seam from hem to knee.",
+      "turn": "Long temporary stitches hold a deep pleat flat on the opposite side of the skirt. Kemi put them in to keep the dress neat in storage.",
+      "exit": "Kemi sets a seam ripper beside Bisi's hand.",
+      "carry": "The pleat is still closed. Bisi has permission to unpick the long storage stitches."
+    },
+    {
+      "number": 18,
+      "title": "Room to Move",
+      "hook": "Bisi lifts the last loose stitch free. The fold opens into a fan.",
+      "turn": "Dami measures the extra width. She would need another handspan of rust fabric to make the same fold.",
+      "exit": "She empties her scrap bag onto the table.",
+      "carry": "Keep the gold pleat open. Dami's scraps are narrow strips in three different lengths."
+    },
+    {
+      "number": 19,
+      "title": "Offcuts",
+      "hook": "Dami puts two narrow strips side by side. The pair is wide enough but too short.",
+      "turn": "Kemi staggers the joins in a second row. Bisi adds the last scrap across the bottom.",
+      "exit": "Dami fans the pieces into a striped wedge.",
+      "carry": "The wedge is a dry layout. Dami must test the joins before teaching the idea."
+    },
+    {
+      "number": 20,
+      "title": "An Empty Chair",
+      "hook": "Dami takes the strips to the machine. Tayo checks his watch and starts packing.",
+      "turn": "Kemi asks him to stay. His editor wants the prize winner alone for the cover.",
+      "exit": "Bisi takes her chair out of the frame.",
+      "carry": "Tayo can still shoot the solo cover. Dami is joining the strips at the machine."
+    },
+    {
+      "number": 21,
+      "title": "The Price of a Cover",
+      "hook": "Kemi sits alone with the gold dress. This picture could fill the empty places in tomorrow's class.",
+      "turn": "She sees Bisi steadying the scraps under Dami's hands and stands up before the shutter fires.",
+      "exit": "She asks Tayo what he can offer them inside the paper.",
+      "carry": "Kemi has given up the solo pose. Bisi has heard the question."
+    },
+    {
+      "number": 22,
+      "title": "Inside Page",
+      "hook": "Tayo offers a small workshop photograph with a caption he can submit today.",
+      "turn": "Kemi agrees on condition the paper gets the names and jobs right. She turns to Bisi for the wording.",
+      "exit": "Bisi asks for the first lesson Kemi owes her.",
+      "carry": "Tayo sets down his bag. The sisters are beside the machine with Dami's joined panel."
+    },
+    {
+      "number": 23,
+      "title": "Lesson Two",
+      "hook": "Bisi opens her exercise book to the page after the solitary dart diagram.",
+      "turn": "Kemi asks what she still wants to learn. Bisi points to the nearly invisible finish on the gold hem.",
+      "exit": "Kemi draws the stitch in the book, then threads a needle for a demonstration.",
+      "carry": "The old lesson resumes at the cutting table. Kemi has the needle. The gold facing is still loose."
+    },
+    {
+      "number": 24,
+      "title": "A Blind Stitch",
+      "hook": "Kemi works one tiny stitch, catching a single thread of the outer cloth.",
+      "turn": "Kemi passes Bisi the needle. Bisi copies her beside the label and turns the dress to check for a mark.",
+      "exit": "She leaves the last few centimetres open and asks Dami where the name should go.",
+      "carry": "The gold hem is nearly mended. The strip can still be moved without cutting the cloth."
+    },
+    {
+      "number": 25,
+      "title": "In Plain Sight",
+      "hook": "Dami suggests the inside neck, where anyone hanging up the dress will see it.",
+      "turn": "Bisi unpicks the strip. Kemi makes room beside her own neck label.",
+      "exit": "Tayo lowers his lens to the two signatures side by side.",
+      "carry": "Both labels sit inside the neckline. The sisters finish the hem as Dami takes her panel to change."
+    },
+    {
+      "number": 26,
+      "title": "Behind the Curtain",
+      "hook": "Dami passes the rust skirt out from the fitting booth, keeping her slip on behind the curtain.",
+      "turn": "Kemi opens the side seam to the knee. Bisi pins in the wedge Dami pieced together.",
+      "exit": "Dami steps out in a workshop wrap and asks them to leave the sewing to her.",
+      "carry": "The skirt is pinned on the table. Dami wants to make the repair she plans to teach."
+    },
+    {
+      "number": 27,
+      "title": "The Second Try",
+      "hook": "After a short sewing break, Dami emerges in the altered skirt. Bisi brings the blue step across the lane.",
+      "turn": "Kemi loads both Dami's arms with folded cloth. This time the wedge opens as Dami steps up.",
+      "exit": "A shutter clicks. Both sisters are laughing in the frame.",
+      "carry": "Tayo has a candid picture of all three at work. Dami stands securely on the step."
+    },
+    {
+      "number": 28,
+      "title": "The Caption",
+      "hook": "Tayo shows the women the picture. He asks for the names from left to right.",
+      "turn": "Kemi credits Bisi with the original cut and herself with the sewing. Dami names her own patchwork repair.",
+      "exit": "Bisi asks for a copy of the picture for her classroom.",
+      "carry": "Tayo has all three credits for submission. A place in tomorrow's lesson is still open."
+    },
+    {
+      "number": 29,
+      "title": "The Front Table",
+      "hook": "Dami offers Bisi the front table in the morning.",
+      "turn": "Bisi writes her name on the class list as a student. She wants to learn the patchwork trick.",
+      "exit": "Kemi takes the pen and signs up underneath her.",
+      "carry": "Overnight reset. The revised flyer names Dami. Both sisters have booked places."
+    },
+    {
+      "number": 30,
+      "title": "A Handspan",
+      "hook": "Next morning, Dami faces a class with her mother and aunt in the front row.",
+      "turn": "She passes round the gold dress, both names visible, then asks the sisters to put their rulers away.",
+      "exit": "Dami sets down the blue step. Each sister reaches for an armful of cloth.",
+      "carry": "End on the first lesson the three women share. The credited dress and the working repair are both in the room."
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "The Inside Label",
+      "clips": [
+        {
+          "title": "The loose facing",
+          "place": "shop",
+          "seconds": 15,
+          "sound": "Steady ceiling fan and a sewing motor across the lane. Dry silk rasp close to the microphone at 0.4 and 6.6. Let the motor wind down as the blue letters come into focus. Carry the fan across the episode break.",
+          "lines": [
+            {
+              "at": 0.35,
+              "end": 2.45,
+              "who": "dami",
+              "text": "Mama, the hem's coming down.",
+              "mode": "off screen"
+            },
+            {
+              "at": 3.15,
+              "end": 5.95,
+              "who": "kemi",
+              "text": "Just tack it. He'll be here soon.",
+              "mode": "on camera"
+            },
+            {
+              "at": 9.65,
+              "end": 11.55,
+              "who": "dami",
+              "text": "Cut by Bisi?",
+              "mode": "off screen"
+            },
+            {
+              "at": 12.95,
+              "end": 14.5,
+              "who": "kemi",
+              "text": "Close it, Dami.",
+              "mode": "on camera"
+            }
+          ],
+          "shots": [
+            {
+              "at": 0,
+              "frame": "e01-c01-s01.jpg",
+              "camera": "90 mm macro, 94 cm high at the south table end, locked along the hem.",
+              "view": "edge",
+              "action": "Dami's right index fingertip catches under a loose fold of gold. The dark slit is barely a finger wide. Her left palm holds the skirt flat beyond it. Keep both faces and the inside of the fold out of view.",
+              "why": "Make the snag visible before Dami names it.",
+              "refs": [
+                "dami",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right index finger rests under the loose edge.",
+                "label": "Fixed face up beneath the flat facing. Completely covered."
+              }
+            },
+            {
+              "at": 2.8,
+              "frame": "e01-c01-s02.jpg",
+              "camera": "32 mm, 1.35 m high, locked from the south aisle. Stack both faces over the table in the vertical frame.",
+              "view": "wide",
+              "action": "Dami leans in from the left, eyes down, right fingertip still hooked under the loose silk. Kemi stands on the right with both hands at her sides. She glances towards the glazed door behind her, weight on her right foot.",
+              "why": "Place mother, daughter and the expected visitor's entrance.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right index finger rests under the loose edge.",
+                "label": "Fixed face up beneath the flat facing. Completely covered."
+              }
+            },
+            {
+              "at": 6.2,
+              "frame": "e01-c01-s03.jpg",
+              "camera": "55 mm, locked 80 cm above the table. West stays frame left and north at the top.",
+              "view": "overhead",
+              "action": "Dami's right thumb meets her hooked index finger. The two fingers peel the loose edge left about its sewn fold. Her left palm keeps the silk from sliding. A narrow ivory strip is exposed across the centre, its lettering sideways.",
+              "why": "Show how the strip comes to light without moving it.",
+              "refs": [
+                "dami",
+                "dress",
+                "label"
+              ],
+              "axis": "neutral",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing back towards the west.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              },
+              "change": {
+                "dress": "Dami pinches the loose facing with her right thumb and index finger and folds it back towards herself.",
+                "label": "The moving facing uncovers the stationary cotton strip."
+              }
+            },
+            {
+              "at": 8.75,
+              "frame": "e01-c01-s04.jpg",
+              "camera": "65 mm at Dami's eye position, 1.43 m high, looking down and east. Hold focus on the stitch plane.",
+              "view": "pov",
+              "action": "The strip fills the middle third. CUT BY BISI reads left to right in blue thread. Dami's left palm is clear of the C and her right fingertips hold the gold fold below the letters. No part of Kemi enters the frame.",
+              "why": "Let the audience read the name just ahead of Dami saying it.",
+              "refs": [
+                "dami",
+                "dress",
+                "label"
+              ],
+              "axis": "neutral",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing back towards the west.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              },
+              "reading": {
+                "reader": "dami",
+                "object": "label",
+                "visible": "content"
+              }
+            },
+            {
+              "at": 12.15,
+              "frame": "e01-c01-s05.jpg",
+              "camera": "85 mm, 1.5 m high, locked from the south. Frame Kemi in close profile on the right, with look room to screen left.",
+              "view": "profile",
+              "action": "Kemi faces screen left towards Dami. At the sound of Bisi's name her jaw tightens. Her gaze drops to the open hem below the crop. Her arms stay down.",
+              "why": "Her answer shows she knows what Dami has found.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing back towards the west.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              }
+            }
+          ]
+        }
+      ],
+      "checkpoint": "Through e01-c01-s05. Kemi has heard the name. Dami still holds the facing back. Stay in the shop on the same afternoon with the fan running."
+    },
+    {
+      "number": 2,
+      "title": "One Name",
+      "clips": [
+        {
+          "title": "The omission",
+          "place": "shop",
+          "seconds": 15,
+          "sound": "Same slow ceiling fan. A bus changes gear outside during the first question. Under the reply keep only the fan and the soft tap of Kemi's fingers on silk. Two dry knocks on the glazed door at 14.25 and 14.65. Cut before anyone answers.",
+          "lines": [
+            {
+              "at": 0.3,
+              "end": 3.1,
+              "who": "dami",
+              "text": "Auntie Bisi cut your prize dress?",
+              "mode": "on camera"
+            },
+            {
+              "at": 4.2,
+              "end": 5.55,
+              "who": "kemi",
+              "text": "Every piece.",
+              "mode": "on camera"
+            },
+            {
+              "at": 6.45,
+              "end": 9.55,
+              "who": "dami",
+              "text": "Why did the paper leave her out?",
+              "mode": "on camera"
+            },
+            {
+              "at": 10.55,
+              "end": 11.55,
+              "who": "kemi",
+              "text": "They didn't.",
+              "mode": "on camera"
+            },
+            {
+              "at": 12.9,
+              "end": 13.8,
+              "who": "kemi",
+              "text": "I did.",
+              "mode": "on camera"
+            }
+          ],
+          "shots": [
+            {
+              "at": 0,
+              "frame": "e02-c01-s01.jpg",
+              "camera": "35 mm, 1.25 m high from the south aisle. Static waist-up two-shot with the hem between them and the glazed door in the background.",
+              "view": "wide",
+              "action": "Dami raises her eyes from the hem to Kemi, still leaning towards screen right. Her hands hold the same fold at the lower edge of frame. Kemi stands opposite with arms down and looks back at her.",
+              "why": "Connect the name to a family member and the prize.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing back towards the west.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              }
+            },
+            {
+              "at": 3.45,
+              "frame": "e02-c01-s02.jpg",
+              "camera": "55 mm at 1.32 m just south of Dami's right shoulder, tilted slightly down. Hold Kemi's eyes and left hand in frame.",
+              "view": "ots",
+              "action": "Beyond Dami's soft shoulder, Kemi lowers her left fingertips to the gold silk just south of the label. She leaves Dami's pinching fingers room and looks straight back at her. Her right hand hangs at her side.",
+              "why": "A careful touch makes the scale of Bisi's contribution land.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing west. Kemi's left fingertips rest on the silk south of the strip.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              },
+              "change": {
+                "dress": "Kemi brings her left hand up from her side and rests its fingertips on the silk without shifting the skirt."
+              }
+            },
+            {
+              "at": 6.05,
+              "frame": "e02-c01-s03.jpg",
+              "camera": "70 mm, 1.51 m high, due south of Dami. Hold her leftward frame position in close profile with look room to the right.",
+              "view": "profile",
+              "action": "Dami looks screen right at her mother. The crease between her brows eases as she offers a way to blame the paper. She keeps her hands in place below the crop.",
+              "why": "Let the question sound like an offer to excuse Kemi.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing west. Kemi's left fingertips rest on the silk south of the strip.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              }
+            },
+            {
+              "at": 10,
+              "frame": "e02-c01-s04.jpg",
+              "camera": "85 mm, 1.5 m high southwest of Kemi. Push in 8 cm during the pause and settle before the knock.",
+              "view": "front",
+              "action": "Kemi meets Dami's eyes just left of lens. She keeps her chin level and takes one breath between replies. Her left hand stays on the cloth below frame. Hold her face through the knocks.",
+              "why": "Give Kemi time to choose honesty before the photographer intervenes.",
+              "refs": [
+                "dami",
+                "kemi",
+                "dress",
+                "label"
+              ],
+              "axis": "left",
+              "state": {
+                "dress": "Inside out on the table, neckline east. Dami's left palm anchors the skirt north of the gap. Her right thumb and index finger hold the facing west. Kemi's left fingertips rest on the silk south of the strip.",
+                "label": "Still sewn flat to the skirt. Blue letters exposed and upright for Dami."
+              }
+            }
+          ]
+        }
+      ],
+      "checkpoint": "Through e02-c01-s04. Tayo has knocked twice from outside. Kemi's left fingertips rest south of the strip. Dami holds the facing open. No time jump or wardrobe change."
+    }
+  ],
+  "checkpoint": "Planning example in English. All 30 stories are outlined. Only episodes 1 and 2 are shot-planned, 15 seconds each. All five reference sheets and nine frames are pending. No images, voice recordings or visual approvals. Resume at e03-c01-s01 on the door after the second knock. Keep Dami west and Kemi east in the same clothes and afternoon light. Add Tayo and the clipping before planning episode 3. Episodes 3–30 still need timing, shots and any new references."
+}

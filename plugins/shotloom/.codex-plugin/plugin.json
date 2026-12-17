@@ -1,0 +1,17 @@
+{
+  "name": "shotloom",
+  "version": "1.1.0",
+  "description": "Turn a story or product into a timed, illustrated storyboard and export a generator-ready shot plan.",
+  "author": {"name": "Dan-Ay"},
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Shotloom",
+    "shortDescription": "Direct a series, short film or UGC ad shot by shot",
+    "longDescription": "Write a story, plan physical blocking, make individual character, location and prop sheets with your chat’s image tool, and review local, timed stills before choosing a video generator.",
+    "developerName": "Dan-Ay",
+    "category": "Productivity",
+    "brandColor": "#214739",
+    "defaultPrompt": ["Plan a 30-episode vertical series.","Storyboard a short film with a complete ending.","Pitch UGC ads for three audiences."]
+  }
+}

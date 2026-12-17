@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "title": "The Last Ferry",
+  "format": "film",
+  "ratio": "9:16",
+  "premise": "At the pier, a woman reads a one-word plea from the person who just boarded the last ferry.",
+  "style": "An Atlantic pier at blue hour. Cool, diffuse skylight, warm practical lights, a burnt orange coat. Natural skin and wet fabric. Quiet, plausible reactions. No lip movement during voiceover.",
+  "refs": [
+    {"id":"mara","kind":"cast","name":"Mara","image":"mara.png","details":"Adult woman, 32, cropped black curls, gold disc studs, rain on an orange hood-down coat, dark knit, charcoal trousers and boots.","voice":"Low and measured. Read as a thought, with a breath between lines."},
+    {"id":"pier","kind":"place","name":"West pier","image":"pier.jpg","details":"The sea lies north. The shed runs along the west edge, ropes on the east. One ferry recedes through mist. The light is blue with amber reflections on the wet boards."},
+    {"id":"card","kind":"prop","name":"Ivory card","image":"card.jpg","details":"Small textured rectangle, landscape, handwritten Stay. on one face in black, the other face blank. The handwriting is upright in landscape orientation. Keep both lower corners free of ink."}
+  ],
+  "episodes": [
+    {"number":1,"title":"A departure in six shots","clips":[
+      {"title":"The note","seconds":5,"place":"pier","sound":"A horn carries over the water. Her thumb rasps against the card.",
+       "lines":[{"at":0.15,"end":2.7,"who":"mara","mode":"voiceover","text":"You had a whole year."}],
+       "shots":[
+        {"at":0,"frame":"01.jpg","view":"front","camera":"50 mm · chest height · locked","action":"Mara faces inland and looks down. The ferry is already moving behind her. She steadies the card with both hands, the blank side facing us.","why":"A message too late","refs":["mara","card"],"reading":{"reader":"mara","object":"card","visible":"back"},"state":{"card":"Mara grips both lower corners"},"axis":"left","review":"checked"},
+        {"at":1.65,"frame":"02.jpg","view":"insert","camera":"100 mm macro · inside her grip · static","action":"From her side, the pad of her left thumb presses into a dry margin. Keep the ink outside the crop.","why":"A moment of hesitation","refs":["mara","card"],"reading":{"reader":"mara","object":"card","visible":"hidden"},"state":{"card":"Mara grips both lower corners"},"axis":"neutral","review":"checked"},
+        {"at":2.75,"frame":"03.jpg","view":"pov","camera":"50 mm · downward gaze · rack focus to ink","action":"Both thumbs hold the lower corners. One word comes into focus, upright in Mara’s hands. Hold long enough to read it.","why":"Stay.","refs":["mara","card"],"reading":{"reader":"mara","object":"card","visible":"content"},"state":{"card":"Mara grips both lower corners"},"axis":"neutral","review":"checked"}
+       ]},
+      {"title":"The choice","seconds":6,"place":"pier","sound":"The motor recedes. One quiet breath, then rain on timber.",
+       "lines":[{"at":2.35,"end":5.15,"who":"mara","mode":"voiceover","text":"I stayed. You didn’t."}],
+       "shots":[
+        {"at":0,"frame":"04.jpg","view":"front","camera":"100 mm · eye level · locked","action":"Her gaze lingers on the note. Resist a tear. A second horn makes her lift her eyes just before the cut.","why":"Let the word land","refs":["mara","card"],"reading":{"reader":"mara","object":"card","visible":"hidden"},"state":{"card":"Mara grips both lower corners"},"axis":"neutral","review":"checked"},
+        {"at":1.55,"frame":"05.jpg","view":"profile","camera":"85 mm · cheek height · pan with her turn","action":"Mara turns towards the sound over her shoulder. She finds the ferry lights to screen right, her lips closed. The card stays below the crop.","why":"Find the departing boat","refs":["mara"],"state":{"card":"Mara grips both lower corners"},"axis":"right","bridge":"Follow her pivot from the neutral eye close-up.","review":"checked"},
+        {"at":3.55,"frame":"06.jpg","view":"wide","camera":"32 mm · rear wide · hold still","action":"Now facing the water, Mara keeps the note in front of her body, hidden from us. She stays on the pier as the boat pulls away. End in silence.","why":"She keeps her promise","refs":["mara"],"state":{"card":"Mara grips both lower corners"},"axis":"right","review":"checked"}
+       ]}
+    ]}
+  ]
+}

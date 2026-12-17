@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "title": "One empty loop | Travel cable case",
+  "format": "ugc",
+  "ratio": "9:16",
+  "style": "Grounded, phone-shot live action in soft window light. Use the real texture of skin, elastic and mesh. Keep the teal zip true to colour. One full-bleed frame per cut. Leave room for type in the edit.",
+  "checkpoint": "Fictional planning example. Two timed scripts and a third pitch. All reference and storyboard filenames are empty slots. No art, recorded speech, visual review or publishing approval.",
+  "brief": {
+    "assumptions": "English-language vertical Reels for a US audience. The goal is saves. Each ad starts with a fresh setup and uses an adult demonstrator. No offer or purchase link.",
+    "claims": [
+      {
+        "claim": "The travel cable case has a teal zip, two internal elastic loops and a mesh pocket.",
+        "evidence": "Fictional product brief. Show the zip in use and both loops and the pocket in the same overhead view.",
+        "permissions": "Example only. Confirm the physical sample, fit of the demo props and permission to use any real branding before production."
+      }
+    ],
+    "props": "Cable colours, assignments and the adapter are staging choices. Show them as the demonstrator’s gear. Make no claim about included items or universal fit.",
+    "captions": "Caption the lines verbatim, two short lines at most, in white on a dark backing. Keep captions below the hands but above the bottom quarter. Place shot overlays in the upper third. Leave the right edge clear for controls. Keep the disclosure visible at upper left throughout. Use the closing overlay as the final caption. Add type in the edit.",
+    "performance": "One relaxed take per script. Let the speaker look down before touching a prop. Keep breaths and the little pauses between items. Carry dialogue across cuts without repeating words.",
+    "hookTest": "Only the opening words change between A and B. Use the same composition, timing, demonstration and CTA within each pair. Only the A hooks for the first two concepts are timed below."
+  },
+  "concepts": [
+    {
+      "id": "checkout",
+      "segment": "Weekend travellers packing up a hotel room",
+      "frustration": "It is easy to leave a charging cable behind when the rest of the bag is packed.",
+      "opening": "An overhead view shows one full loop and one empty loop. A white connector just peeks out from under a book.",
+      "hooks": {
+        "A": "Ready to check out? Look again.",
+        "B": "What’s missing from this case?"
+      },
+      "demonstration": "Spot the empty loop, retrieve the hidden phone cable and put it beside the watch cable. Tuck the loose adapter into the mesh.",
+      "evidence": "Match the opening view with the final overhead so the viewer can count both cables and see the adapter.",
+      "cta": "Save this for your next hotel stay.",
+      "measure": "Compare saves per thousand views across the two openings."
+    },
+    {
+      "id": "mic",
+      "segment": "Solo video creators setting up on location",
+      "frustration": "The mic cable is needed first, while the camera lead and adapter can wait.",
+      "opening": "The creator rests a hand on the closed case and looks straight into the lens. The teal zip runs across the foreground.",
+      "hooks": {
+        "A": "Need just the mic cable?",
+        "B": "Which loop gets the mic?"
+      },
+      "demonstration": "Unzip, open and slide the yellow mic cable out of the right loop. Hold it beside the case.",
+      "evidence": "Stay overhead through the release so the camera lead and adapter remain in sight.",
+      "cta": "Save this for your next shoot.",
+      "measure": "Compare the share of viewers who stay through the cable release at ten seconds."
+    },
+    {
+      "id": "twins",
+      "segment": "Travel partners sharing one case",
+      "frustration": "Two identical white charging cables are hard to tell apart.",
+      "opening": "The demonstrator holds up two matching connectors, one in each hand, and looks from one to the other.",
+      "hooks": {
+        "A": "Which one’s yours?",
+        "B": "Did we swap cables?"
+      },
+      "demonstration": "Agree on a side for each person. Lay down both coils, slip one under each loop and add ‘Yours’ and ‘Mine’ in the edit.",
+      "evidence": "Use one uninterrupted overhead take. Follow the left-hand cable to the left loop and the right-hand cable to the right loop.",
+      "cta": "Send this to your travel buddy.",
+      "measure": "Compare shares per thousand views across the two openings."
+    }
+  ],
+  "refs": [
+    {
+      "id": "kit",
+      "kind": "cast",
+      "name": "Kit",
+      "details": "Fictional adult demonstrator, 32, medium build, brown skin, short dark curls, brown eyes, rust crewneck with sleeves pushed to elbows, dark jeans, canvas shoes, bare wrists and short nails. Right-handed. Show the same person standing in front and rear views with natural hands, one visible portrait face and the back of the head in the rear view.",
+      "voice": "Conversational English, low and bright with a dry little pause before a reveal. No recording or voice permissions supplied.",
+      "image": "ugc-kit.png"
+    },
+    {
+      "id": "desk",
+      "kind": "place",
+      "name": "Hotel desk",
+      "details": "Wide oak desk below a plain wall. Kit sits at the south edge facing north. Daylight enters from a window on the west wall. Case centred within forearm reach. Keep west at screen left in all overheads. Record an empty wide, reverse and overhead view.",
+      "image": "ugc-desk.png"
+    },
+    {
+      "id": "case",
+      "kind": "product",
+      "name": "Travel cable case",
+      "details": "Teal zip, two internal elastic loops and one mesh pocket. For staging, place the hinge north, loops side by side in the base running east to west, mesh on the inside lid with its mouth at the far edge. Show closed, open, side and hand-scale detail views. No branding.",
+      "image": "ugc-case.png"
+    },
+    {
+      "id": "watch",
+      "kind": "prop",
+      "name": "Watch cable",
+      "details": "Kit’s short black coil with a round charging puck facing up. Show both ends and the coiled shape at hand scale.",
+      "image": "ugc-watch.png"
+    },
+    {
+      "id": "phone",
+      "kind": "prop",
+      "name": "Phone cable",
+      "details": "Kit’s loosely coiled white charging cable. Show the white connector extending a thumb’s width beyond the coil.",
+      "image": "ugc-phone.png"
+    },
+    {
+      "id": "book",
+      "kind": "prop",
+      "name": "Paperback",
+      "details": "Closed plain blue paperback with no lettering. Show front, back and the edge opposite the spine. Spine runs along the west edge of the book.",
+      "image": "ugc-book.png"
+    },
+    {
+      "id": "adapter",
+      "kind": "prop",
+      "name": "Adapter",
+      "details": "Kit’s small amber plug adapter, unbranded. Show face, side, reverse and size between thumb and index finger.",
+      "image": "ugc-adapter.png"
+    },
+    {
+      "id": "cameraLead",
+      "kind": "prop",
+      "name": "Camera cable",
+      "details": "Kit’s coiled charcoal camera lead. Show the coil and connectors from above and the side.",
+      "image": "ugc-camera-lead.png"
+    },
+    {
+      "id": "mic",
+      "kind": "prop",
+      "name": "Mic cable",
+      "details": "Kit’s short yellow microphone lead with a black plug. Show the small coil and plug from above and the side.",
+      "image": "ugc-mic.png"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "One empty loop · 30s",
+      "concept": "checkout",
+      "variant": "A",
+      "segment": "Weekend travellers packing up a hotel room",
+      "hook": "Ready to check out? Look again.",
+      "evidence": "The opening and closing overheads show the same two elastic loops. The white cable moves from under the book to the empty loop. The amber adapter goes into the mesh pocket.",
+      "disclosure": "Mock ad · Fictional product · AI-written script. Review any sponsorship and synthetic media labels before real use.",
+      "cta": "Save this for your next hotel stay.",
+      "clips": [
+        {
+          "title": "The checkout count",
+          "place": "desk",
+          "seconds": 30,
+          "sound": "Quiet room, faint wheels rolling down the corridor. Keep the paperback scrape, the soft brush of elastic and the mesh rustle. Let the room go quiet for the three-item count.",
+          "lines": [
+            {"at": 0.15, "end": 2.65, "who": "kit", "text": "Ready to check out? Look again.", "mode": "off screen"},
+            {"at": 3.25, "end": 4.75, "who": "kit", "text": "Watch cable’s here.", "mode": "on camera"},
+            {"at": 5.3, "end": 6.45, "who": "kit", "text": "Phone cable?", "mode": "on camera"},
+            {"at": 8.1, "end": 10.1, "who": "kit", "text": "Ah. Under the book.", "mode": "off screen"},
+            {"at": 11.3, "end": 14.75, "who": "kit", "text": "Slide it under the second elastic loop.", "mode": "off screen"},
+            {"at": 15.85, "end": 19.05, "who": "kit", "text": "Little adapter goes in the mesh pocket.", "mode": "off screen"},
+            {"at": 19.85, "end": 22.95, "who": "kit", "text": "Watch. Phone. Adapter.", "mode": "off screen"},
+            {"at": 23.65, "end": 26.15, "who": "kit", "text": "Okay. Now we can check out.", "mode": "on camera"},
+            {"at": 26.75, "end": 29.65, "who": "kit", "text": "Save this for your next hotel stay.", "mode": "off screen"}
+          ],
+          "shots": [
+            {
+              "at": 0,
+              "frame": "ugc-checkout-01.jpg",
+              "camera": "35 mm overhead, locked 80 cm above the desk, south at frame bottom.",
+              "view": "overhead",
+              "axis": "neutral",
+              "action": "Kit’s open hands rest at the near edge. The black watch cable fills the left loop. The empty right loop catches the light. A sliver of white protrudes from the book’s right edge.",
+              "why": "Give the viewer the clue before Kit spots it.",
+              "overlay": "Hotel checkout",
+              "refs": ["kit", "case", "watch", "phone", "book", "adapter"],
+              "state": {
+                "case": "Open flat at centre, teal zip undone, right loop empty.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "White coil under east edge of book, connector exposed.",
+                "book": "Closed on desk west of case.",
+                "adapter": "Loose on desk east of case."
+              }
+            },
+            {
+              "at": 3,
+              "frame": "ugc-checkout-02.jpg",
+              "camera": "50 mm frontal at seated eye height, locked north of the desk. Frame face and forearms.",
+              "view": "front",
+              "axis": "neutral",
+              "action": "Kit leans forward, left fingertip beside the watch cable and right index hovering over the gap. Eyes drop from the lens to the gap, then flick toward the book. Let the question hang.",
+              "why": "Put a face and a small moment of doubt to the empty space.",
+              "refs": ["kit", "case", "watch", "phone", "book", "adapter"],
+              "state": {
+                "case": "Open flat at centre, teal zip undone, right loop empty.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "White coil under east edge of book, connector exposed.",
+                "book": "Closed on desk west of case.",
+                "adapter": "Loose on desk east of case."
+              }
+            },
+            {
+              "at": 7,
+              "frame": "ugc-checkout-03.jpg",
+              "camera": "40 mm just above Kit’s right shoulder, angled down. Pan a hand’s width from the book to the case.",
+              "view": "ots",
+              "axis": "right",
+              "action": "Kit’s left fingers raise the book’s east edge. The spine stays on the desk. The right thumb and first two fingers pinch the exposed white coil, clear of the left fingertips.",
+              "why": "Reveal where the missing cable was hiding.",
+              "refs": ["kit", "book", "phone", "case", "watch", "adapter"],
+              "state": {
+                "case": "Open flat at centre, teal zip undone, right loop empty.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "Kit’s right fingers on white coil, partly beneath book.",
+                "book": "East edge lifted by Kit’s left hand, spine supported on desk.",
+                "adapter": "Loose on desk east of case."
+              },
+              "change": {
+                "book": "Both hands leave the loops. Kit’s left fingers lift the near corner of the book.",
+                "phone": "Kit reaches across with the right hand and draws the coil free."
+              }
+            },
+            {
+              "at": 10.8,
+              "frame": "ugc-checkout-04.jpg",
+              "camera": "85 mm macro, locked just above the desk from the southeast, aimed into the gap under the elastic.",
+              "view": "insert",
+              "axis": "right",
+              "action": "Left index hooks the edge of the right loop. Right thumb and fingers flatten the coil and feed it north under the raised band. Keep the connector clear of the fingertips.",
+              "why": "Show the cable passing under the elastic in profile.",
+              "refs": ["kit", "case", "phone", "book", "watch"],
+              "state": {
+                "case": "Open flat at centre, Kit’s left index lifting right loop.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "Kit’s right hand guiding white coil halfway under right loop.",
+                "book": "Closed on desk west of case."
+              },
+              "change": {
+                "book": "Once the cable clears the edge, Kit lowers and releases the book.",
+                "case": "The free left index lifts the right elastic.",
+                "phone": "Kit brings the freed coil to the near edge of the loop and slips it underneath."
+              }
+            },
+            {
+              "at": 15.5,
+              "frame": "ugc-checkout-05.jpg",
+              "camera": "55 mm high three-quarter view from the southeast, 45 cm above the desk. Tilt up from the loops to the lid.",
+              "view": "insert",
+              "axis": "right",
+              "action": "Both coils sit under the bands. Kit’s left thumb holds the mesh mouth open. Right thumb and index angle the amber adapter down into it, leaving the top visible.",
+              "why": "Show where the loose piece goes and how the pocket opens.",
+              "refs": ["kit", "case", "watch", "phone", "adapter"],
+              "state": {
+                "case": "Open flat, both loops seated, left thumb lifting mesh lip.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "White coil seated in right loop.",
+                "adapter": "Kit’s right thumb and index guiding adapter into mesh."
+              },
+              "change": {
+                "phone": "Kit centres the coil, releases the elastic over it and withdraws the right fingers.",
+                "case": "The left hand moves from the released loop to the mesh lip.",
+                "adapter": "The free right hand pinches the adapter on the desk and carries it to the pocket."
+              }
+            },
+            {
+              "at": 19.5,
+              "frame": "ugc-checkout-06.jpg",
+              "camera": "Repeat the first 35 mm overhead, locked 80 cm up, with identical framing.",
+              "view": "overhead",
+              "axis": "neutral",
+              "action": "Kit’s hands rest back at the near edge. Hold the whole open case through the three beats. Both coils are visible and the amber shape shows through the mesh.",
+              "why": "Let viewers count the three items against the opening frame.",
+              "overlay": "Watch · Phone · Adapter",
+              "refs": ["kit", "case", "watch", "phone", "book", "adapter"],
+              "state": {
+                "case": "Open flat, two loops occupied, mesh lip released.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "White coil seated in right loop.",
+                "book": "Closed on desk west of case.",
+                "adapter": "Inside mesh pocket, visible through mesh."
+              },
+              "change": {
+                "adapter": "Kit slides the adapter below the rim and lets go.",
+                "case": "Left thumb releases the mesh and both hands withdraw to the near edge."
+              }
+            },
+            {
+              "at": 23.5,
+              "frame": "ugc-checkout-07.jpg",
+              "camera": "50 mm frontal at seated eye height, locked north of desk. Crop just below the shoulders.",
+              "view": "front",
+              "axis": "neutral",
+              "action": "Kit looks up from the case into the lens, shoulders settling on the exhale. A small nod. Both hands stay on the desk below frame.",
+              "why": "Answer the opening question with a relieved beat.",
+              "refs": ["kit"],
+              "state": {"case": "Open flat, two loops occupied, mesh lip released."}
+            },
+            {
+              "at": 26.5,
+              "frame": "ugc-checkout-08.jpg",
+              "camera": "50 mm from the south, 55 cm above the desk, locked on the open case with the book outside the crop.",
+              "view": "insert",
+              "axis": "neutral",
+              "action": "The teal zip frames the two coils and amber adapter. Hands and face are out of view. Leave clear oak above the lid for the closing line.",
+              "why": "Hold a clean view of the arrangement worth saving.",
+              "overlay": "Save this for your next hotel stay.",
+              "refs": ["case", "watch", "phone", "adapter"],
+              "state": {
+                "case": "Open flat, two loops occupied, mesh lip released.",
+                "watch": "Seated in left loop, puck up.",
+                "phone": "White coil seated in right loop.",
+                "adapter": "Inside mesh pocket, visible through mesh."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Just the mic · 15s",
+      "concept": "mic",
+      "variant": "A",
+      "segment": "Solo video creators setting up on location",
+      "hook": "Need just the mic cable?",
+      "evidence": "The teal zip opens. One overhead take shows the mic cable coming out while the camera lead and adapter remain in place.",
+      "disclosure": "Mock ad · Fictional product · AI-written script. Review any sponsorship and synthetic media labels before real use.",
+      "cta": "Save this for your next shoot.",
+      "clips": [
+        {
+          "title": "One cable out",
+          "place": "desk",
+          "seconds": 15,
+          "sound": "Low hotel room tone. Keep the zip audible under the second line. Leave a beat for the elastic settling and the soft tap of the plug on wood.",
+          "lines": [
+            {"at": 0.1, "end": 1.95, "who": "kit", "text": "Need just the mic cable?", "mode": "on camera"},
+            {"at": 2.15, "end": 3.85, "who": "kit", "text": "Follow the teal zip.", "mode": "off screen"},
+            {"at": 4.85, "end": 7.85, "who": "kit", "text": "Camera on the left. Mic on the right.", "mode": "off screen"},
+            {"at": 8.15, "end": 9.65, "who": "kit", "text": "Lift. Slide.", "mode": "off screen"},
+            {"at": 10.1, "end": 12, "who": "kit", "text": "The other two? Still there.", "mode": "off screen"},
+            {"at": 12.3, "end": 14.85, "who": "kit", "text": "Save this for your next shoot.", "mode": "off screen"}
+          ],
+          "shots": [
+            {
+              "at": 0,
+              "frame": "ugc-mic-01.jpg",
+              "camera": "35 mm frontal, chest height north of desk, slight handheld drift. Keep Kit’s eyes and the case in the central column.",
+              "view": "front",
+              "axis": "neutral",
+              "action": "Kit leans in with one eyebrow lifted, eyes on the lens. Left palm rests lightly on the closed case. Right hand is free on the desk. The teal zip faces the lens along the edges.",
+              "why": "Invite the viewer to pick one cable before seeing inside.",
+              "overlay": "On location",
+              "refs": ["kit", "case", "cameraLead", "mic", "adapter"],
+              "state": {
+                "case": "Closed on desk, hinge north, pull at northwest corner, left palm on lid.",
+                "cameraLead": "Charcoal coil in left loop.",
+                "mic": "Yellow coil in right loop.",
+                "adapter": "Amber adapter in mesh pocket."
+              }
+            },
+            {
+              "at": 2,
+              "frame": "ugc-mic-02.jpg",
+              "camera": "50 mm from above Kit’s right shoulder, 45 cm over the desk. Follow the pull around the near edge.",
+              "view": "ots",
+              "axis": "right",
+              "action": "Kit looks down. Left palm braces the centre of the lid. Right thumb and index guide the teal zip from the west edge across the near edge toward the east side.",
+              "why": "Let the sound and movement identify the zip.",
+              "refs": ["kit", "case", "cameraLead", "mic", "adapter"],
+              "state": {
+                "case": "Left palm bracing lid, right fingers drawing zip along south edge.",
+                "cameraLead": "Charcoal coil in left loop.",
+                "mic": "Yellow coil in right loop.",
+                "adapter": "Amber adapter in mesh pocket."
+              },
+              "change": {"case": "Kit reaches to the northwest corner with the right hand and pulls the slider around the west and south edges to the northeast stop."}
+            },
+            {
+              "at": 4.25,
+              "frame": "ugc-mic-03.jpg",
+              "camera": "40 mm high angle from the southeast at shoulder height. Tilt with the lid and settle on both loops.",
+              "view": "ots",
+              "axis": "right",
+              "action": "The left hand braces the west edge of the base. Kit’s right fingertips lift the near rim of the lid away from the body, revealing the charcoal and yellow coils side by side.",
+              "why": "Map each cable to its loop before the pull.",
+              "overlay": "Left · Camera     Right · Mic",
+              "refs": ["kit", "case", "cameraLead", "mic", "adapter"],
+              "state": {
+                "case": "Zip undone, left hand bracing base, right hand opening lid north.",
+                "cameraLead": "Charcoal coil in left loop.",
+                "mic": "Yellow coil in right loop.",
+                "adapter": "Amber adapter in mesh pocket."
+              },
+              "change": {"case": "Right fingers release the slider. Left palm clears the lid and steadies the base as the right hand lifts the near rim."}
+            },
+            {
+              "at": 7.5,
+              "frame": "ugc-mic-04.jpg",
+              "camera": "35 mm locked overhead, 70 cm above desk. Keep the full lid, both loops and a palm’s width of desk to the right visible through 12.2 seconds.",
+              "view": "overhead",
+              "axis": "neutral",
+              "action": "Both hands hover at the yellow coil. Kit’s left index is at the edge of the right elastic. Right thumb and two fingers touch the near end of the coil. The entire mesh pocket and camera lead stay visible.",
+              "why": "Prove the extraction in a single take. Hold for the viewer to check what remained.",
+              "overlay": "One cable out",
+              "refs": ["kit", "case", "cameraLead", "mic", "adapter"],
+              "state": {
+                "case": "Open flat, left index at right loop.",
+                "cameraLead": "Charcoal coil in left loop.",
+                "mic": "Right fingers on yellow coil in right loop.",
+                "adapter": "Amber adapter in mesh pocket."
+              },
+              "change": {
+                "case": "Kit lays the lid flat, releases both edges and lifts the right loop with the left index. Let the loop settle once the plug clears.",
+                "mic": "Kit pinches the yellow coil in the right hand, slides it south clear of the band by ten seconds and sets it down to the east. Release the cable and withdraw both hands."
+              }
+            },
+            {
+              "at": 12.2,
+              "frame": "ugc-mic-05.jpg",
+              "camera": "55 mm from the south, 50 cm above the desk, locked three-quarter product view. Keep the yellow coil inside the safe area.",
+              "view": "insert",
+              "axis": "neutral",
+              "action": "The yellow coil rests beside the open case. The empty right loop, charcoal cable and amber adapter all remain in view. Hands are clear of the frame.",
+              "why": "Show the finished setup through the last word.",
+              "overlay": "Save this for your next shoot.",
+              "refs": ["case", "cameraLead", "mic", "adapter"],
+              "state": {
+                "case": "Open flat, right loop empty.",
+                "cameraLead": "Charcoal coil in left loop.",
+                "mic": "Yellow coil on desk east of case, released.",
+                "adapter": "Amber adapter in mesh pocket."
+              },
+              "change": {
+                "case": "The preceding overhead shows the released elastic falling flat.",
+                "mic": "The preceding overhead shows Kit setting down the freed coil."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Shotloom · Storyboard studio</title>
+<style>__CSS__</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M3 22V5h18M15 31h18V14"/><path d="M12 12l13 6-13 6z" fill="currentColor" stroke-linejoin="round"/></g></svg>Shotloom</div>
+<nav><button id="start" class="accent">+ New idea</button><button id="load">Open project</button><button id="ref">References</button><button id="save">Export ↗︎</button></nav>
+</header>
+<main id="main">
+<div class="headline"><div><div class="label" id="mode"></div><h1 id="name"></h1></div><div class="stack"><select id="part" aria-label="Choose episode or variant"></select><button id="progress"></button></div></div>
+<div class="stage">
+<div id="monitor"><div class="reticle"></div><div id="screen"><img id="still" alt=""><span id="absent"></span></div><button id="replace">Change frame</button><span id="tag"></span></div>
+<div id="right">
+<div class="row eyebrow"><span id="shot"></span><span id="length"></span></div>
+<h2 id="why"></h2>
+<p id="action"></p>
+<p class="lens" id="camera"></p>
+<div class="spoken"><div id="speaker" class="label"></div><blockquote id="words"></blockquote></div>
+<div class="panel"><div id="continuity"></div>
+<div class="row"><button id="review">Review frame</button><button id="prompt">Shot prompts ↗︎</button></div></div>
+</div>
+</div>
+<div class="transport"><div class="row buttons"><button id="prev" aria-label="Previous shot">‹</button><button class="accent" id="play">▶︎ Play</button><button id="next" aria-label="Next shot">›</button></div><span id="clock"></span><input aria-label="Timeline in seconds" type="range" id="seek" min="0" step=".01" value="0"><select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div>
+<div id="clips" aria-label="Jump to clip"></div>
+<div id="strip" aria-label="Jump to frame"></div>
+<footer><span id="totals"></span><span>Silent storyboard · Space to play · ← → to step</span></footer>
+</main>
+<section id="print"></section>
+<dialog id="dialog"><div class="row"><h2 id="modalTitle"></h2><button id="close" aria-label="Close dialog">✕</button></div><div id="body"></div></dialog>
+<input hidden type="file" id="file" accept=".json"><input hidden type="file" id="media" accept="image/jpeg,image/png,image/webp" multiple>
+<div role="status" id="toast"></div>
+<noscript>Open the downloaded file in a browser with JavaScript enabled to play it offline.</noscript>
+<script type="application/json" id="examples">[]</script>
+<script type="application/json" id="pack">__DATA__</script>
+<script type="application/json" id="rules">__RULES__</script>
+<script type="application/json" id="guide">__GUIDE__</script>
+<script>__JS__</script>
+</body>
+</html>

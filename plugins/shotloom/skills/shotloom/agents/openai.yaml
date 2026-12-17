@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shotloom"
+  short_description: "Direct a series, short film or UGC ad shot by shot"
+  default_prompt: "Use $shotloom to turn my idea into an illustrated, timed storyboard and prepare a video handoff."
